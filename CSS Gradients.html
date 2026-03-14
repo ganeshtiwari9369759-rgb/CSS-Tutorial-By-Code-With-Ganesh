@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Background-Gradients in html</title>
+    <style>
+        .a {
+            width: 600px;
+            height: 300px;
+            border: 2px solid black;
+            padding: 20px;
+            background: linear-gradient(red, yellow);
+            background: linear-gradient(red, yellow, green);
+            background: linear-gradient(to left, red, yellow, green);
+            background: linear-gradient(to right, red, yellow, green);
+            background: linear-gradient(to top, red, yellow, green);
+            background: linear-gradient(to bottom, red, yellow, green);
+            background: linear-gradient(to bottom right, red, yellow, green, blue, indigo);
+            float: left;
+            margin-bottom: 20px;
+
+        }
+
+        .b {
+            width: 600px;
+            height: 300px;
+            border: 2px solid black;
+            padding: 20px;
+            background: repeating-linear-gradient(red, yellow);
+            background: repeating-linear-gradient(red, yellow, green);
+            background: repeating-linear-gradient(to left, red, yellow 10%, green 20%);
+            background: repeating-linear-gradient(to right, red, yellow 10%, green 20%);
+            background: repeating-linear-gradient(red, yellow 5%, green 10%);
+            float: right;
+            margin-bottom: 20px;
+        }
+
+        .c {
+            width: 600px;
+            height: 300px;
+            border: 2px solid black;
+            padding: 20px;
+            background: Radial-gradient(red, yellow);
+            background: Radial-gradient(red, yellow, green);
+            background: Radial-gradient(to left, red, yellow 10%, green 20%);
+            background: Radial-gradient(to right, red, yellow 10%, green 20%);
+            background: Radial-gradient(red, yellow 5%, green 10%);
+            float: left;
+            margin-bottom: 20px;
+        }
+
+        .d {
+            width: 600px;
+            height: 300px;
+            border: 2px solid black;
+            padding: 20px;
+            background: Repeating-Radial-gradient(red, yellow);
+            background: Repeating-Radial-gradient(red, yellow, green);
+            background: Repeating-Radial-gradient(to left, red, yellow 10%, green 20%);
+            background: Repeating-Radial-gradient(to right, red, yellow 10%, green 20%);
+            background: Repeating-Radial-gradient(red, yellow 5%, green 10%);
+            margin-bottom: 20px;
+            float: right;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="a">
+        <h1>linear-gradient Property</h1>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis autem odit, delectus soluta
+        excepturi unde illo incidunt alias quisquam harum a natus! Recusandae quaerat quae quibusdam vitae similique sit
+        porro, iure id sint vel possimus hic, molestiae impedit quo accusamus quam deserunt excepturi consequatur
+        dignissimos est ab! Quam officia quod numquam. Iusto deleniti sunt perferendis assumenda quo fuga quaerat
+        asperiores temporibus doloremque perspiciatis cum beatae, id necessitatibus velit sit a aspernatur ad!
+        Voluptatem aperiam corporis ea porro nobis. Possimus dicta eveniet excepturi quis natus nulla illo eligendi.
+        Neque, maxime doloribus. Quibusdam voluptates ipsum at qui? Eveniet aspernatur aperiam quisquam velit?
+    </div>
+    <div class="b">
+        <h1>Repeating-linear-gradient Property</h1>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis autem odit, delectus soluta
+        excepturi unde illo incidunt alias quisquam harum a natus! Recusandae quaerat quae quibusdam vitae similique sit
+        porro, iure id sint vel possimus hic, molestiae impedit quo accusamus quam deserunt excepturi consequatur
+        dignissimos est ab! Quam officia quod numquam. Iusto deleniti sunt perferendis assumenda quo fuga quaerat
+        asperiores temporibus doloremque perspiciatis cum beatae, id necessitatibus velit sit a aspernatur ad!
+        Voluptatem aperiam corporis ea porro nobis. Possimus dicta eveniet excepturi quis natus nulla illo eligendi.
+        Neque, maxime doloribus. Quibusdam voluptates ipsum at qui? Eveniet aspernatur aperiam quisquam velit?
+    </div>
+    <div class="c">
+        <h1>Radial-gradient Property</h1>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis autem odit, delectus soluta
+        excepturi unde illo incidunt alias quisquam harum a natus! Recusandae quaerat quae quibusdam vitae similique sit
+        porro, iure id sint vel possimus hic, molestiae impedit quo accusamus quam deserunt excepturi consequatur
+        dignissimos est ab! Quam officia quod numquam. Iusto deleniti sunt perferendis assumenda quo fuga quaerat
+        asperiores temporibus doloremque perspiciatis cum beatae, id necessitatibus velit sit a aspernatur ad!
+        Voluptatem aperiam corporis ea porro nobis. Possimus dicta eveniet excepturi quis natus nulla illo eligendi.
+        Neque, maxime doloribus. Quibusdam voluptates ipsum at qui? Eveniet aspernatur aperiam quisquam velit?
+    </div>
+    <div class="d">
+        <h1>Repeating-Radial-gradient Property</h1>
+        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Officiis autem odit, delectus soluta
+        excepturi unde illo incidunt alias quisquam harum a natus! Recusandae quaerat quae quibusdam vitae similique sit
+        porro, iure id sint vel possimus hic, molestiae impedit quo accusamus quam deserunt excepturi consequatur
+        dignissimos est ab! Quam officia quod numquam. Iusto deleniti sunt perferendis assumenda quo fuga quaerat
+        asperiores temporibus doloremque perspiciatis cum beatae, id necessitatibus velit sit a aspernatur ad!
+        Voluptatem aperiam corporis ea porro nobis. Possimus dicta eveniet excepturi quis natus nulla illo eligendi.
+        Neque, maxime doloribus. Quibusdam voluptates ipsum at qui? Eveniet aspernatur aperiam quisquam velit?
+    </div>
+</body>
+
+</html>

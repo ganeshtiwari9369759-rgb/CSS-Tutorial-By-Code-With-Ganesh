@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS tables in html</title>
+    <style>
+        table,
+        tr,
+        th,
+        td {
+            border: 2px solid black;
+            text-align: center;
+            border-spacing: 10px;
+            border-collapse: separate;
+            border-collapse: collapse;
+        }
+
+        td,th {
+            vertical-align: bottom;
+            vertical-align: middle;
+            vertical-align: top;
+            padding: 20px;
+        }
+        caption
+        {
+            caption-side: bottom;
+            caption-side: top;
+        }
+    </style>
+</head>
+
+<body>
+    <table>
+        <caption>Student Details</caption>
+        <tr>
+            <th>Name</th>
+            <th>Course</th>
+            <th>Branch</th>
+        </tr>
+        <tr>
+            <td>Ganesh Tiwari Lorem ipsum, dolor sit amet consectetur adipisicing elit. Pariatur, suscipit.</td>
+            <td>B.tech</td>
+            <td>CSE</td>
+        </tr>
+        <tr>
+            <td>Mahesh Tiwari Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad, libero?</td>
+            <td>B.A</td>
+            <td>History</td>
+        </tr>
+        <tr>
+            <td>Ayush Tiwari Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ratione, sapiente.</td>
+            <td>12<sup>th</sup></td>
+            <td>Science</td>
+        </tr>
+        <tr>
+            <td>Anshika Tiwari Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ratione, sapiente.</td>
+            <td>11<sup>th</sup></td>
+            <td>Science</td>
+        </tr>
+        <tr>
+            <td>Ajay Tiwari Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ratione, sapiente.</td>
+            <td>B.tech</td>
+            <td>ME</td>
+        </tr>
+    </table>
+</body>
+
+</html>

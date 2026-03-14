@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Transition in html</title>
+    <style>
+        .a {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            transition-property: width, height, background-color;
+            transition-duration: 2s, 2s, 2s;
+        }
+
+        .a:hover {
+            width: 400px;
+            height: 400px;
+            background-color: green;
+        }
+
+        .b {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            transition: width, height, background-color, 2s, 2s, 2s;
+        }
+
+        .b:hover {
+            width: 400px;
+            height: 400px;
+            background-color: green;
+        }
+
+        .c {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            transition: all 2s;
+        }
+
+        .c:hover {
+            width: 400px;
+            height: 400px;
+            background-color: green;
+        }
+
+        .d {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            transition: all 2s;
+            transition-timing-function: linear;
+            transition-timing-function: ease;
+            transition-timing-function: ease-in;
+            transition-timing-function: ease-out;
+            transition-timing-function: ease-in-out;
+            transition-timing-function: step-end;
+            transition-timing-function: step-start;
+            transition-timing-function: steps(4);
+            transition-timing-function: steps(4,start);
+            transition-timing-function: steps(4,end);
+            
+        }
+
+        .d:hover {
+            width: 400px;
+            height: 400px;
+            background-color: green;
+        }
+        
+        .e {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            transition: all 2s;
+            transition-timing-function: linear;
+            transition-delay: 2s;
+            
+        }
+
+        .e:hover {
+            width: 400px;
+            height: 400px;
+            background-color: green;
+        }
+        .f {
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            transition: all 2s linear 2s;
+            
+        }
+
+        .f:hover {
+            width: 400px;
+            height: 400px;
+            background-color: green;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="a"></div>
+    <hr><br>
+    <div class="b"></div>
+    <hr><br>
+    <div class="c"></div>
+    <hr><br>
+    <div class="d"></div>
+    <hr><br>
+     <div class="e"></div>
+    <hr><br>
+      <div class="f"></div>
+    <hr><br>
+</body>
+
+</html>

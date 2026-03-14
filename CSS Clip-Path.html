@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Clip-Path in html</title>
+    <style>
+        img {
+            clip-path: circle(30% at 40% 50%);
+        }
+
+        .a {
+            clip-path: ellipse(15% 40% at 50% 50%);
+        }
+
+        .b {
+            clip-path: inset(15% 40% 15% 10%);
+        }
+
+        .c {
+            clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Clip-Path Property</h1>
+    <img src="car.jpg" alt="Images Not Found" width="600px">
+    <br>
+    <hr>
+    <img src="car.jpg" alt="Images Not Found" width="600px" class="a">
+    <br>
+    <hr>
+    <img src="car.jpg" alt="Images Not Found" width="600px" class="b">
+    <br>
+    <hr>
+    <img src="car.jpg" alt="Images Not Found" width="600px" class="c">
+    <br>
+    <hr>
+
+</body>
+
+</html>
